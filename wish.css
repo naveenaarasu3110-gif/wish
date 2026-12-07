@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #c7e9e6,
+        #ffe0e9,
+        #fff2e8
+    );
+    min-height: 100vh;
+    color: #684454;
+    text-align: center;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.top-text {
+    color: #ad5575;
+    font-size: 14px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 7vw, 46px);
+    color: #bd5077;
+    margin-bottom: 20px;
+}
+
+.cow-container {
+    margin: 20px auto;
+    animation: bounce 2s infinite ease-in-out;
+}
+
+.cow-container img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+    box-shadow: 0 10px 30px #82636a30;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+.puzzle-box,
+.wish-box {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 28px 20px;
+    margin: 25px auto;
+    border-radius: 22px;
+    box-shadow: 0 8px 25px #a66b8530;
+}
+
+.puzzle-box h2,
+.wish-box h2 {
+    color: #c24e7a;
+    margin-bottom: 15px;
+}
+
+.puzzle-box p,
+.wish-box p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 13px;
+    border: 2px solid #e8a7bd;
+    border-radius: 12px;
+    outline: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+button {
+    background: #c9507e;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #a93666;
+    transform: scale(1.05);
+}
+
+#feedback {
+    color: #c03965;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.wish-box {
+    display: none;
+    animation: reveal 1s ease;
+}
+
+.wish-box h3 {
+    color: #c24e7a;
+    margin: 20px 0;
+}
+
+.signature {
+    font-weight: bold;
+    color: #c24e7a;
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 13px;
+    color: #94677b;
+}
+
+@keyframes reveal {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 14px;
+    }
+
+    .cow-container img {
+        border-radius: 15px;
+    }
+
+    .puzzle-box,
+    .wish-box {
+        padding: 23px 16px;
+    }
+}
